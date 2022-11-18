@@ -1,0 +1,5 @@
+- [홈](https://lab.ssafy.com/sjb378/finalfestival/-/wikis/home)
+- 팀 규칙
+   - [개발 규칙](https://lab.ssafy.com/sjb378/finalfestival/-/wikis/개발규칙)
+   - 회의
+      - [2022-11-18](https://lab.ssafy.com/sjb378/finalfestival/-/wikis/2022-11-18)
