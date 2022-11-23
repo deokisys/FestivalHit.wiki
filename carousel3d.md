@@ -29,4 +29,4 @@
 - 이를 위해 데이터가 전부 받기 전엔 v-if를 이용해 랜더링을 멈추게 하고, 다 받았을때 v-if를 통해 해당 carousel이 변화된 값을 바로 랜더링 되도록 하였다.
 
  ## 코드 보기
-- [코드](aa8ed4f27dc82e2d5ad91efaadc4a86de5f6523e)
+- [코드](https://lab.ssafy.com/sjb378/finalfestival/-/commit/aa8ed4f27dc82e2d5ad91efaadc4a86de5f6523e)
