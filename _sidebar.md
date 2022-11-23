@@ -10,3 +10,4 @@
 - 공유하고싶은것
    - [api에서 db로 저장하기 javascript](https://lab.ssafy.com/sjb378/finalfestival/-/wikis/api%EB%A1%9C%EB%B6%80%ED%84%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9E%85%EB%A0%A5-javascript)
    - [게시판 생각](https://lab.ssafy.com/sjb378/finalfestival/-/wikis/게시판생각)
+   - [carouse-3d문제](https://lab.ssafy.com/sjb378/finalfestival/-/wikis/carousel3d)
